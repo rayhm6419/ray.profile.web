@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ray Lei — Data Analyst</title>
+  <meta name="description" content="Ray (Haoming) Lei, data analyst in Seattle: demand forecasting, logistics analytics, dashboards and AI tools built with Claude Code." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ TOP BAR ============ -->
+  <nav class="pill-nav" aria-label="Main">
+    <span class="pill-nav-marker" aria-hidden="true"></span>
+    <a href="#hello" data-section="hello">Hello</a>
+    <a href="#experience" data-section="experience">Experience</a>
+    <a href="#project" data-section="project">Projects</a>
+  </nav>
+
+  <a href="#contact" class="btn btn-orange top-cta">Get in touch</a>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero panel" id="hello" aria-label="Hello">
+      <div class="hero-copy">
+        <h1 class="hero-title">Hi, I'm Ray</h1>
+        <span class="tag tag-hero">Data Analyst</span>
+        <p class="hero-intro">I build the data pipelines, dashboards, and AI agents that keep operations moving.
+          From <strong>$1M in cost savings</strong> to <strong>98.5% SLA compliance</strong>.</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-orange">Get in touch</a>
+          <a href="#project" class="text-link">See my work →</a>
+        </div>
+      </div>
+
+      <div class="avatar-stage" id="avatarStage">
+        <div class="avatar-frames" id="avatarFrames" hidden></div>
+        <div class="avatar-bubble" aria-hidden="true">Insight found!</div>
+        <!-- Placeholder avatar (only shown if the video frames are missing) -->
+        <svg class="avatar-svg" id="avatarSvg" viewBox="0 0 400 460" role="img" aria-label="Cartoon avatar of Ray">
+          <defs>
+            <radialGradient id="skin" cx="45%" cy="35%" r="70%"><stop offset="0%" stop-color="#ffd2ae" /><stop offset="60%" stop-color="#f0a97c" /><stop offset="100%" stop-color="#c97a52" /></radialGradient>
+            <radialGradient id="hairG" cx="50%" cy="30%" r="70%"><stop offset="0%" stop-color="#3a3632" /><stop offset="100%" stop-color="#121110" /></radialGradient>
+            <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2a2a2a" /><stop offset="100%" stop-color="#121212" /></linearGradient>
+            <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity=".3" /></filter>
+          </defs>
+          <g id="body"><path d="M40 460 C50 370 110 335 200 335 C290 335 350 370 360 460 Z" fill="url(#shirt)" /></g>
+          <rect x="172" y="290" width="56" height="56" rx="18" fill="#d88c62" />
+          <g id="head" filter="url(#soft)">
+            <ellipse cx="92" cy="200" rx="22" ry="30" fill="#e59a6e" /><ellipse cx="308" cy="200" rx="22" ry="30" fill="#e59a6e" />
+            <ellipse cx="200" cy="190" rx="112" ry="122" fill="url(#skin)" />
+            <path fill="url(#hairG)" d="M88 170 C70 110 95 60 140 52 C150 20 190 18 205 38 C222 10 270 20 276 52 C320 60 338 110 314 168 C305 135 292 118 270 110 C278 125 276 135 270 140 C252 118 230 108 205 106 C212 118 210 126 204 130 C185 112 160 108 140 112 C144 124 140 134 132 138 C118 128 104 140 88 170 Z" />
+            <path id="browL" d="M128 132 Q152 118 178 130" fill="none" stroke="#1a1614" stroke-width="10" stroke-linecap="round" />
+            <path id="browR" d="M222 130 Q248 118 272 132" fill="none" stroke="#1a1614" stroke-width="10" stroke-linecap="round" />
+            <g id="eyes">
+              <g class="eye"><ellipse cx="152" cy="180" rx="26" ry="28" fill="#fff" /><g class="pupil"><circle cx="152" cy="182" r="12" fill="#1a1614" /></g></g>
+              <g class="eye"><ellipse cx="248" cy="180" rx="26" ry="28" fill="#fff" /><g class="pupil"><circle cx="248" cy="182" r="12" fill="#1a1614" /></g></g>
+              <rect id="lidL" x="122" y="148" width="60" height="0" fill="#eaa277" /><rect id="lidR" x="218" y="148" width="60" height="0" fill="#eaa277" />
+            </g>
+            <path id="mouth" d="M170 258 Q200 280 230 258" fill="#6b2a22" stroke="#4a1a14" stroke-width="5" stroke-linecap="round" />
+          </g>
+          <g id="bubble" opacity="0" transform="translate(268 30)"><rect width="124" height="44" rx="12" fill="#ff7a00" /><text x="62" y="28" text-anchor="middle" class="bubble-txt">INSIGHT FOUND!</text></g>
+        </svg>
+      </div>
+
+      <a href="#experience" class="scroll-hint" aria-label="Scroll down">
+        <span class="mouse"><span class="wheel"></span></span>
+        <svg viewBox="0 0 16 10" aria-hidden="true"><path d="M2 2l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+      </a>
+    </section>
+
+    <!-- ============ STORY: one continuous scene (Experience → Projects) ============
+         The picture on the right is a video played by scrolling:
+         typing → puts the laptop down → stands up → walks over → points at the projects. -->
+    <section class="story" id="story">
+      <div class="story-stage" aria-hidden="true">
+        <canvas id="storyCanvas"></canvas>
+      </div>
+
+      <div class="story-content">
+        <div class="chapter chapter-exp" aria-label="Experience">
+          <div class="heading-wrap" id="experience">
+            <span class="tag">Experience</span>
+            <h2 class="section-title">Where I've<br />been working.</h2>
+          </div>
+
+          <div class="exp-intro">
+            <p>3+ years turning last-mile delivery data into forecasts, dashboards and AI tools. The highlights are below; every number, tool and project is in my résumé.</p>
+            <a href="assets/Haoming_Lei_Resume.pdf" download class="btn btn-orange btn-resume">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              Download Full Resume
+            </a>
+          </div>
+
+          <!-- Edit your jobs here: newest first -->
+          <ol class="timeline">
+            <li class="job">
+              <span class="job-when">Jun 2026 — Now</span>
+              <h3>Independent Data Consultant <em>@ Freelance</em></h3>
+              <p>Rebuilt <strong>Power BI</strong> and <strong>Salesforce CRM</strong> reporting for small businesses: cut refresh memory <strong>67% from 4.2 GB to 1.4 GB</strong> to end failures, and delivered a live sales report with <strong>100% field-level reconciliation</strong> that caught a <strong>3-point margin overstatement</strong> and a <strong>15%+ date error</strong>.</p>
+            </li>
+            <li class="job">
+              <span class="job-when">Nov 2024 — Now</span>
+              <h3>Data Analyst, Last Mile <em>@ Weee!</em></h3>
+              <p>Cut <strong>cost-to-revenue from 9% to 6%</strong>, saving <strong>about $1M</strong>, and raised <strong>on-time delivery from 94% to 98%</strong> across 5 regions. Own the <strong>92% accurate</strong> weekly forecast sizing drivers and routes, and built <strong>Claude Code</strong> agents and scorecards across <strong>~150 drivers</strong> that save <strong>60+ hours a week</strong> and cut overtime by <strong>3%</strong>.</p>
+            </li>
+            <li class="job">
+              <span class="job-when">Oct 2023 — Oct 2024</span>
+              <h3>Operation Analyst <em>@ UniUni</em></h3>
+              <p>Led the Seattle launch from zero, qualifying <strong>8 delivery partners</strong> to hit <strong>8,000 packages/day in 3 months</strong> while cutting rates from <strong>$3 to $2 per package</strong>. Raised <strong>partner SLA from 92% to 98.5%</strong> and improved <strong>data accuracy by 35%</strong> across <strong>100K+ daily records</strong>.</p>
+            </li>
+          </ol>
+
+          <ul class="chips" aria-label="Tools">
+            <li>SQL</li><li>Python</li><li>Tableau</li><li>Power BI</li><li>Excel</li><li>LightGBM</li><li>Amazon Redshift</li><li>Claude Code</li>
+          </ul>
+
+          <p class="edu">
+            <span>MS, Computer &amp; Information Science · Bellevue University</span>
+            <span>BS, Statistics (Data Science) · UC Davis</span>
+          </p>
+        </div>
+
+        <!-- breathing room while he puts the laptop down and walks over -->
+        <div class="chapter chapter-walk" aria-hidden="true">
+          <p class="walk-note">Okay — enough typing.<br />Let me show you what I've built.</p>
+        </div>
+
+        <div class="chapter chapter-work" aria-label="Projects">
+          <div class="heading-wrap" id="project">
+            <span class="tag">Selected</span>
+            <h2 class="section-title">Things I've<br />built.</h2>
+          </div>
+
+          <!-- Edit your projects here. Each chart is set up with data-* attributes (see js/charts.js). -->
+          <div class="projects">
+            <article class="project">
+              <div class="thumb thumb-navy"><div class="chart" data-chart="bar" data-title="Late rate by shipping mode (%)" data-labels="Same Day,First Class,Second Class,Standard" data-values="48,100,80,40" data-unit="% late"></div></div>
+              <h3>Why are 57% of orders late?</h3>
+              <p>It's the delivery promise, not the operations: First Class never once met its 1-day promise, and Same Day hides a noon cutoff. A model barely beats a 4-row lookup table.</p>
+              <p class="project-tools">SQL (DuckDB) · Python (pandas)</p>
+            </article>
+            <article class="project">
+              <div class="thumb thumb-teal"><div class="chart" data-chart="bar" data-title="Stock needed for a 98.7% fill rate (index)" data-labels="2-week cover rule,Forecast-driven policy" data-values="100,85.4" data-unit="" data-highlight="1"></div></div>
+              <h3>Same service, 14.6% less stock</h3>
+              <p>Inventory planning on Walmart M5 sales: LightGBM forecasts set safety stock and reorder points, tested in a 52-week simulated replay against a rule of thumb.</p>
+              <p class="project-tools">SQL (DuckDB) · Python · LightGBM</p>
+            </article>
+            <article class="project">
+              <div class="thumb thumb-plum"><div class="chart" data-chart="scatter" data-title="PO lead time: quoted vs actual (days)" data-points="5,4.8;7,6.7;8,8.2;10,12.8;14,16.4" data-xunit="d" data-tip="Quoted {x} days → actual {y}"></div></div>
+              <h3>Supply chain KPIs straight from an ERP</h3>
+              <p>Ran Odoo on PostgreSQL in Docker and computed supplier OTIF, lead time and the 3-way match in SQL. The two slowest vendors ran 2.4–2.8 days past their quotes.</p>
+              <p class="project-tools">SQL · PostgreSQL · Docker · Python</p>
+            </article>
+            <article class="project">
+              <div class="thumb thumb-ink"><div class="chart" data-chart="bar" data-title="Peak refresh memory (GB)" data-labels="Before,After" data-values="4.2,1.4" data-unit=" GB" data-highlight="1"></div></div>
+              <h3>A Power BI report that stopped crashing</h3>
+              <p>Client work: merged 8 monthly tables into one model and set up incremental refresh. Peak memory dropped 67% and the memory-limit errors stopped.</p>
+              <p class="project-tools">Power BI · Data modeling · Incremental refresh</p>
+            </article>
+            <a class="project project-new" href="#contact">
+              <div class="thumb thumb-dashed"><span class="plus" aria-hidden="true">+</span></div>
+              <h3>Start a new project</h3>
+              <p>Dashboards · Analysis · Automation — freelance welcome</p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact panel panel-sand" id="contact" aria-label="Contact">
+      <div class="contact-copy">
+        <h2 class="contact-title">Let's work<br />together!</h2>
+        <p class="contact-intro">Hiring a data analyst, or need help with forecasting, dashboards or reporting? Say hi. I'm based in Bellevue, WA and open to Seattle and the Bay Area.</p>
+        <div class="icon-row">
+          <a href="mailto:haoml6419@gmail.com" class="icon-btn" aria-label="Email">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8" /><path d="M3.5 6l8.5 7 8.5-7" fill="none" stroke="currentColor" stroke-width="1.8" /></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/raymond0320/" target="_blank" rel="noopener" class="icon-btn" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 9h3v10H5zM6.5 4.5a1.75 1.75 0 110 3.5 1.75 1.75 0 010-3.5zM10 9h2.9v1.4h.04c.4-.76 1.4-1.56 2.9-1.56 3.1 0 3.66 2.04 3.66 4.7V19h-3v-4.8c0-1.15-.02-2.62-1.6-2.62-1.6 0-1.84 1.25-1.84 2.54V19H10z" /></svg>
+          </a>
+          <a href="https://github.com/rayhm6419?tab=repositories" target="_blank" rel="noopener" class="icon-btn" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5a9.5 9.5 0 00-3 18.5c.48.09.65-.2.65-.46v-1.6c-2.64.57-3.2-1.27-3.2-1.27-.43-1.1-1.06-1.4-1.06-1.4-.86-.59.07-.58.07-.58.95.07 1.45.98 1.45.98.85 1.45 2.22 1.03 2.76.79.09-.61.33-1.03.6-1.27-2.1-.24-4.32-1.05-4.32-4.68 0-1.03.37-1.88.98-2.54-.1-.24-.43-1.2.09-2.5 0 0 .8-.26 2.6.97a9 9 0 014.74 0c1.8-1.23 2.6-.97 2.6-.97.52 1.3.19 2.26.09 2.5.61.66.98 1.5.98 2.54 0 3.64-2.22 4.44-4.34 4.67.34.3.64.88.64 1.77v2.63c0 .26.17.55.66.46A9.5 9.5 0 0012 2.5z" /></svg>
+          </a>
+          <a href="assets/Haoming_Lei_Resume.pdf" download class="icon-btn" aria-label="Download résumé (PDF)" title="Download résumé">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </a>
+        </div>
+        <a href="mailto:haoml6419@gmail.com" class="email-link">haoml6419@gmail.com</a>
+      </div>
+      <div class="contact-art">
+        <img src="assets/avatar/wave.webp" width="1493" height="2000" alt="Ray waving hello" />
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#top" class="icon-btn up" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6m0 0l-5.5 5.5M12 6l5.5 5.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+    </a>
+    <p class="footer-copy">© <span id="year"></span> Ray Lei · Built with curiosity &amp; clean data · Design inspired by <a href="https://david-hckh.com" target="_blank" rel="noopener">David Heckhoff</a></p>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/raymond0320/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/rayhm6419?tab=repositories" target="_blank" rel="noopener">GitHub</a>
+      <a href="assets/Haoming_Lei_Resume.pdf" download>Résumé</a>
+    </div>
+  </footer>
+
+  <div class="tooltip" id="tooltip" role="status"></div>
+
+  <script src="js/avatar.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/story.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
